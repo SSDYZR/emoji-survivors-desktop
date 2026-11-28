@@ -1,0 +1,22 @@
+[package]
+name = "emoji-survivors-rust"
+version = "0.1.0"
+edition = "2021"
+description = "像素幸存者（Emoji Survivors）Rust 桌面版 —— macroquad 原生重写"
+
+[[bin]]
+name = "EmojiSurvivors-rust"
+path = "src/main.rs"
+
+[dependencies]
+macroquad = "0.4"
+image = { version = "0.25", default-features = false, features = ["png"] } # 截图自检用 PNG 编码
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

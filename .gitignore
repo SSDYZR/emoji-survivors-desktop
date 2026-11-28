@@ -1,0 +1,21 @@
+# 便携 Rust 工具链（~1GB，搭建步骤见 docs/Rust桌面版移植方案.md 第二节；.cargo/config.toml 镜像配置保留在仓库）
+.rustup/
+.cargo/registry/
+.cargo/bin/
+.cargo/.package-cache*
+.cargo/.global-cache
+
+# 本机环境脚本（内含本机绝对路径，不入库；搭建方法见 docs）
+rust-env.sh
+
+# 构建产物（cargo build 重新生成；正式发布可挂 GitHub Release）
+target/
+
+# 会话/截图临时目录
+_tmp/
+
+# 本机快捷方式（内含绝对路径，仅本机用）
+EmojiSurvivors.lnk
+
+# 存档（测试产物，跟随 exe 不跟随仓库）
+save.json

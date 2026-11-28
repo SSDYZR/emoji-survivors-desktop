@@ -1,0 +1,6 @@
+# cargo 依赖镜像（USTC 稀疏索引，国内提速）
+[source.crates-io]
+replace-with = 'ustc-sparse'
+
+[source.ustc-sparse]
+registry = "sparse+https://mirrors.ustc.edu.cn/crates.io-index/"
